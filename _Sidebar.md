@@ -1,1 +1,1 @@
-Download
+[Download](https://github.com/Gerjan77/notEvilDime/releases)
