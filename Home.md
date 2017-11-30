@@ -19,4 +19,4 @@ Windows 7
 
 Let's start mining!
 
-![Mining](https://i.imgur.com/qfR0Ci9.jpg)
+![Mining](https://i.imgur.com/qfR0Ci9.jpg?1)
