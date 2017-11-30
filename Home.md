@@ -4,7 +4,7 @@ This project is a cryptocurrency project, and in fact comparable to the Bitcoin 
 Remember the days when you could mine Bitcoin on your PC's processor? We bring back those days with the notEvilDime cryptocurrency.
 
 Much like Bitcoin, the block chain is sha256d encrypted. 
-But notEvilDime is much smaller! Our network hashrate is 320 MH/s and the blockchain size is just 16 Mb. 
+But notEvilDime is much smaller! Our network hashrate is 320 MH/s and the blockchain size is just 17 Mb. 
 
 Let's start the project with a good Multiplatform client.
 
