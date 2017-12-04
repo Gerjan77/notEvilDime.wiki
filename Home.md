@@ -1,4 +1,6 @@
-Welcome to the notEvilDime wiki!
+### Welcome to the notEvilDime (NED) wiki!
+
+![notEvilDime](https://i.imgur.com/u37zS4S.png?1)
 
 This project is a cryptocurrency project, and in fact comparable to the Bitcoin in its early days.
 Remember the days when you could mine Bitcoin on your PC's processor? We bring back those days with the notEvilDime cryptocurrency.
